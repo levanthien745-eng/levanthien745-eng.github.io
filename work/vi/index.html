@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lê Văn Thiện — Dựng Video Chuyên Nghiệp, Thiết Kế 2D/3D &amp; Kết Nối KOC</title>
+  <meta name="description" content="Hồ sơ năng lực Lê Văn Thiện: Dựng video Reels/TikTok Ads, YouTube 16:9 &amp; hậu kỳ 60fps; Thiết kế bản vẽ 2D CAD, phối cảnh 3D nội thất &amp; nhận diện thương hiệu; CTV kết nối &amp; booking KOC đa ngành. Zalo: 0789 326 557." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://levanthien745-eng.github.io/work/vi/" />
+  <meta property="og:title" content="Lê Văn Thiện — Dựng Video, Thiết Kế 2D/3D &amp; Booking KOC" />
+  <meta property="og:description" content="Làm việc trực tiếp 1-1 (Remote toàn quốc): Edit Video TikTok/Reels/YouTube, Thiết kế 2D/3D Nội thất &amp; Thương hiệu, CTV Kết nối KOC bán hàng thực chiến. Zalo: 0789 326 557." />
+  <meta property="og:image" content="https://levanthien745-eng.github.io/work/media/portfolio/08_Luxury_Architecture_Spatial_Brand_Monograph.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --paper: #ffffff;
+      --soft: #f2eee6;
+      --ink: #16191f;
+      --muted: #555c68;
+      --line: #e4ddd0;
+      --accent: #0f6b5c;
+      --accent-soft: #e6f4f0;
+      --brass: #a87528;
+      --theater: #101319;
+      --theater-card: #171c26;
+      --theater-line: #283042;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Top Navigation */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(250, 248, 244, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      padding: 12px 20px;
+    }
+    .topbar-inner {
+      max-width: 1160px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--ink) !important; text-decoration: none !important; }
+    .brand-mark {
+      width: 34px; height: 34px; border-radius: 9px;
+      background: var(--ink); color: #faf8f4;
+      display: grid; place-items: center; font-weight: 800; font-size: 14px; letter-spacing: 0.04em;
+    }
+    .brand-name { font-weight: 800; font-size: 15.5px; letter-spacing: 0.01em; line-height: 1.2; }
+    .brand-sub { font-size: 12px; color: var(--muted); font-weight: 500; }
+
+    .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { font-size: 13.5px; font-weight: 600; color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--ink); }
+
+    .nav-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .lang-switch {
+      display: inline-flex; border: 1px solid var(--line); border-radius: 99px; background: var(--paper); padding: 3px;
+    }
+    .lang-switch a, .lang-switch span {
+      font-size: 12px; font-weight: 700; padding: 4px 11px; border-radius: 99px; text-decoration: none !important;
+    }
+    .lang-switch .active { background: var(--ink); color: #fff; }
+    .lang-switch a { color: var(--muted); }
+    .lang-switch a:hover { color: var(--ink); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      padding: 10px 18px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
+      border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+      text-decoration: none !important; transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: var(--ink); box-shadow: 0 6px 18px rgba(22,25,31,0.08); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn-primary:hover { background: #0c584c; border-color: #0c584c; }
+    .btn-dark { background: var(--ink); border-color: var(--ink); color: #fff; }
+    .btn-sm { padding: 7px 13px; font-size: 12.5px; }
+
+    /* Container & Hero */
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 44px 20px 80px; }
+    .hero {
+      display: grid; grid-template-columns: 1.45fr 1fr; gap: 32px; align-items: start;
+      padding-bottom: 40px; border-bottom: 1px solid var(--line);
+    }
+    .kicker {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--accent); background: var(--accent-soft); padding: 5px 12px; border-radius: 99px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: clamp(32px, 4.4vw, 48px); line-height: 1.14; font-weight: 600;
+      letter-spacing: -0.02em; margin-bottom: 16px; color: var(--ink);
+    }
+    h1 em { font-style: italic; color: var(--accent); }
+    .hero-lead { font-size: 16px; color: var(--muted); max-width: 650px; margin-bottom: 24px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .info-card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px 24px; box-shadow: 0 12px 32px rgba(22,25,31,0.04);
+    }
+    .info-title { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brass); margin-bottom: 12px; }
+    .info-row {
+      display: flex; justify-content: space-between; gap: 12px; padding: 9px 0;
+      border-bottom: 1px solid #f0ebe2; font-size: 13.5px;
+    }
+    .info-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .info-row span { color: var(--muted); }
+    .info-row strong { color: var(--ink); text-align: right; }
+
+    /* 3 Core Pillars Strip */
+    .pillars {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+      margin: 34px 0 56px;
+    }
+    .pillar-card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px; display: flex; flex-direction: column; gap: 8px;
+      text-decoration: none !important; color: var(--ink);
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+    .pillar-card:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 14px 28px rgba(15,107,92,0.08); }
+    .pillar-num { font-size: 12px; font-weight: 800; color: var(--accent); letter-spacing: 0.06em; text-transform: uppercase; }
+    .pillar-card h2 { font-size: 18px; font-weight: 800; line-height: 1.3; }
+    .pillar-card p { font-size: 13.5px; color: var(--muted); }
+    .pillar-link { margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 700; color: var(--accent); }
+
+    /* Sections */
+    section.block { margin-bottom: 64px; scroll-margin-top: 86px; }
+    .sec-head { margin-bottom: 24px; }
+    .sec-tag { font-size: 12px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--brass); margin-bottom: 6px; }
+    .sec-title { font-family: "Newsreader", Georgia, serif; font-size: clamp(26px, 3vw, 34px); line-height: 1.2; font-weight: 600; margin-bottom: 8px; }
+    .sec-desc { color: var(--muted); font-size: 15px; max-width: 760px; }
+
+    /* Video Theater */
+    .theater {
+      background: var(--theater); color: #f4f6fa; border-radius: 20px; padding: 26px;
+      border: 1px solid var(--theater-line); box-shadow: 0 22px 48px rgba(16,19,25,0.16);
+      margin-bottom: 22px;
+    }
+    .video-split { display: grid; grid-template-columns: 300px 1fr; gap: 28px; align-items: center; }
+    .cinema-split { display: grid; grid-template-columns: 1.35fr 1fr; gap: 26px; align-items: center; }
+    .phone-frame {
+      background: #05070c; border: 2px solid #2b354a; border-radius: 22px; overflow: hidden;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+    }
+    .phone-frame video { width: 100%; display: block; aspect-ratio: 9 / 16; background: #000; }
+    .wide-frame {
+      background: #000; border: 1px solid #2d3952; border-radius: 14px; overflow: hidden;
+    }
+    .wide-frame video { width: 100%; display: block; aspect-ratio: 16 / 9; }
+    .theater h3 { font-size: 20px; font-weight: 700; margin-bottom: 8px; color: #fff; }
+    .theater p { font-size: 14.5px; color: #b8c2d4; margin-bottom: 14px; }
+    .bullet-dark { list-style: none; display: grid; gap: 10px; }
+    .bullet-dark li {
+      background: var(--theater-card); border: 1px solid var(--theater-line); border-radius: 11px;
+      padding: 11px 14px; font-size: 13.5px; color: #d5dce9;
+    }
+    .bullet-dark li strong { color: #5eead4; display: block; margin-bottom: 2px; font-size: 13.5px; }
+
+    .mini-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .mini-box {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px;
+    }
+    .mini-box h4 { font-size: 14.5px; font-weight: 800; margin-bottom: 5px; color: var(--ink); }
+    .mini-box p { font-size: 13px; color: var(--muted); }
+
+    /* Design 2D/3D Grid */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .work-card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: 0 8px 24px rgba(22,25,31,0.03);
+    }
+    .work-card img { width: 100%; height: auto; display: block; border-bottom: 1px solid var(--line); }
+    .work-body { padding: 18px 20px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+    .work-body h3 { font-size: 17px; font-weight: 800; line-height: 1.3; }
+    .work-body p { font-size: 13.5px; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px; }
+    .tag {
+      font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 6px;
+      background: var(--soft); color: var(--ink); border: 1px solid var(--line);
+    }
+
+    /* KOC Booking Panel */
+    .koc-wrap {
+      display: grid; grid-template-columns: minmax(260px, 370px) 1fr; gap: 26px; align-items: start;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 24px;
+    }
+    .koc-wrap img { width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; }
+    .koc-list { list-style: none; display: grid; gap: 11px; margin: 14px 0 20px; }
+    .koc-list li {
+      background: #f6faf8; border: 1px solid #cde5dd; border-radius: 12px;
+      padding: 12px 15px; font-size: 14px; color: var(--ink);
+    }
+    .koc-list strong { color: var(--accent); display: block; margin-bottom: 2px; }
+
+    /* Process & Contact CTA */
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 28px; }
+    .step {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px;
+    }
+    .step-n { font-size: 12px; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+    .step h4 { font-size: 15px; font-weight: 800; margin-bottom: 5px; }
+    .step p { font-size: 13px; color: var(--muted); }
+
+    .cta-banner {
+      background: var(--ink); color: #faf8f4; border-radius: 20px; padding: 30px 28px;
+      display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap;
+    }
+    .cta-banner h3 { font-family: "Newsreader", Georgia, serif; font-size: 28px; font-weight: 600; margin-bottom: 6px; }
+    .cta-banner p { color: #b8c2d4; font-size: 14.5px; max-width: 580px; }
+    .cta-banner .btn-white { background: #fff; color: var(--ink); border-color: #fff; }
+    .cta-banner .btn-outline-light { background: transparent; color: #fff; border-color: #475569; }
+
+    footer {
+      margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line);
+      color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+
+    @media (max-width: 900px) {
+      .hero, .pillars, .video-split, .cinema-split, .grid-2, .koc-wrap, .steps { grid-template-columns: 1fr; }
+      .mini-grid-4 { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 520px) {
+      .mini-grid-4 { grid-template-columns: 1fr; }
+      .wrap { padding: 28px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <div class="brand-mark">LT</div>
+        <div>
+          <div class="brand-name">Lê Văn Thiện</div>
+          <div class="brand-sub">Dựng Video · Thiết Kế 2D/3D · Kết Nối KOC</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#dung-video">Dựng Video</a>
+        <a href="#thiet-ke-2d-3d">Thiết Kế 2D/3D</a>
+        <a href="#booking-koc">Booking KOC</a>
+        <a href="#lien-he">Liên Hệ</a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang-switch" aria-label="Chuyển ngôn ngữ">
+          <span class="active">Tiếng Việt</span>
+          <a href="../index.html">English</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://zalo.me/0789326557" target="_blank" rel="noopener">Zalo: 0789 326 557</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <div class="kicker">Làm việc trực tiếp 1-1 · Remote toàn quốc</div>
+        <h1>Dựng Video Chuyên Nghiệp, Thiết Kế <em>2D/3D Nội Thất</em> &amp; Kết Nối KOC Thực Chiến.</h1>
+        <p class="hero-lead">
+          Mình là <strong>Lê Văn Thiện</strong>, làm việc trực tiếp cùng nhãn hàng, chủ shop và doanh nghiệp (không qua trung gian). Tập trung vào 3 mảng mũi nhọn tạo ra kết quả nhìn thấy rõ: <strong>dựng video giữ chân người xem</strong>, <strong>thiết kế mặt bằng CAD 2D/3D &amp; ấn phẩm thương hiệu</strong>, và <strong>CTV kết nối KOC bán hàng thực tế</strong>.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://zalo.me/0789326557" target="_blank" rel="noopener">Nhắn Zalo báo giá gọn: 0789 326 557</a>
+          <a class="btn" href="../CV_Le_Van_Thien_VN.pdf" target="_blank" rel="noopener">Xem CV Tiếng Việt (PDF)</a>
+          <a class="btn" href="https://drive.google.com/drive/folders/1H-b6arxFY_vPum8DyZJwCfCTWLwOJ4A4" target="_blank" rel="noopener">Kho Mẫu Google Drive</a>
+        </div>
+      </div>
+      <aside class="info-card">
+        <div class="info-title">Thông tin liên hệ trực tiếp</div>
+        <div class="info-row"><span>Người thực hiện</span><strong>Lê Văn Thiện (Cá nhân)</strong></div>
+        <div class="info-row"><span>Zalo công việc</span><strong><a href="https://zalo.me/0789326557" target="_blank" rel="noopener">0789 326 557</a></strong></div>
+        <div class="info-row"><span>Email</span><strong><a href="mailto:levanthien745@gmail.com">levanthien745@gmail.com</a></strong></div>
+        <div class="info-row"><span>Khu vực</span><strong>Pleiku, Gia Lai (Remote toàn quốc)</strong></div>
+        <div class="info-row"><span>Hình thức nhận</span><strong>Theo lẻ từng sản phẩm / Gói tuần / Tháng</strong></div>
+        <div class="info-row"><span>Phiên bản Quốc tế</span><strong><a href="../index.html">English Portfolio →</a></strong></div>
+      </aside>
+    </section>
+
+    <!-- 3 CORE PILLARS -->
+    <div class="pillars">
+      <a class="pillar-card" href="#dung-video">
+        <div class="pillar-num">Mảng 01 · Video &amp; Hậu Kỳ</div>
+        <h2>Dựng Video Ngắn, YouTube &amp; Motion</h2>
+        <p>TikTok/Reels Ads bán hàng, YouTube dài 16:9 tài liệu/kể chuyện, phim cưới 60fps, teaser sự kiện và hiệu ứng chữ.</p>
+        <span class="pillar-link">Xem video mẫu trực tiếp ↓</span>
+      </a>
+      <a class="pillar-card" href="#thiet-ke-2d-3d">
+        <div class="pillar-num">Mảng 02 · 2D/3D &amp; Thương Hiệu</div>
+        <h2>Thiết Kế Mặt Bằng CAD, 3D &amp; Bao Bì</h2>
+        <p>Vẽ mặt bằng 2D bố trí công năng, dựng phối cảnh 3D &amp; video camera bay thực tế, thiết kế logo, bao bì in ấn, banner.</p>
+        <span class="pillar-link">Xem dự án thiết kế ↓</span>
+      </a>
+      <a class="pillar-card" href="#booking-koc">
+        <div class="pillar-num">Mảng 03 · CTV Kết Nối KOC</div>
+        <h2>Booking KOC Bán Hàng Đa Ngành</h2>
+        <p>Kết nối KOC Nano/Micro (1K–100K+ FL) cho Thời trang, Mỹ phẩm, F&amp;B, Nội thất, Thú cưng. Linh hoạt Freecast &amp; Paid Cast.</p>
+        <span class="pillar-link">Xem quy trình hợp tác ↓</span>
+      </a>
+    </div>
+
+    <!-- SECTION 1: VIDEO -->
+    <section id="dung-video" class="block">
+      <div class="sec-head">
+        <div class="sec-tag">Trụ cột 01 // Dựng Video &amp; Chỉnh Màu 60fps</div>
+        <h2 class="sec-title">Sản Xuất &amp; Hậu Kỳ Video Đa Định Dạng (9:16 Dọc &amp; 16:9 Ngang)</h2>
+        <p class="sec-desc">Tập trung vào nhịp cắt sắc gọn, tư liệu thật, cân màu tự nhiên không bệt và âm thanh cân bằng chuẩn phát sóng — phù hợp cả quảng cáo chuyển đổi ngắn lẫn kênh YouTube dài hạn.</p>
+      </div>
+
+      <!-- 9:16 Vertical Reel -->
+      <div class="theater">
+        <div class="video-split">
+          <div class="phone-frame">
+            <video controls playsinline preload="metadata" poster="../media/portfolio/espresso-v122-poster.jpg" src="../media/espresso-macro-v122-60fps-web.mp4"></video>
+          </div>
+          <div>
+            <h3>Mẫu 01 — Video Dọc 9:16 (TikTok / Instagram Reels / Ads F&amp;B)</h3>
+            <p>Phong cách ánh sáng ban ngày tự nhiên cho ngành F&amp;B, mỹ phẩm, thời trang và review sản phẩm. Tối ưu giữ chân người xem ngay 3 giây đầu và chừa sạch vùng hiển thị nút tương tác của TikTok/Reels.</p>
+            <ul class="bullet-dark">
+              <li><strong>Nhịp cắt &amp; Speed-Ramp mượt 60fps</strong>Bắt chuẩn nhịp nhạc và chuyển động rót/va chạm sản phẩm để tạo cảm giác sống động, không nhàm chán.</li>
+              <li><strong>Màu sắc ấm tự nhiên, sạch chi tiết</strong>Chỉnh màu tôn chất liệu thật của sản phẩm và làn da người mẫu, không lạm dụng khung chữ rối mắt.</li>
+              <li><strong>Âm thanh thực tế (Foley + Nhạc nền)</strong>Trộn tiếng rót, tiếng đá va chạm cùng nhạc nền ở mức -14 LUFS nghe êm rõ trên loa điện thoại.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- 16:9 Wide Commercial -->
+      <div class="theater">
+        <div class="cinema-split">
+          <div class="wide-frame">
+            <video controls playsinline preload="metadata" poster="../media/portfolio/tvc-v12-poster.jpg" src="../media/tvc-cinema-v12-60fps-web.mp4"></video>
+          </div>
+          <div>
+            <h3>Mẫu 02 — Video Ngang 16:9 (TVC Sản Phẩm &amp; Chỉnh Màu Nhiều Bước)</h3>
+            <p>Phù hợp cho video giới thiệu sản phẩm cao cấp, phim doanh nghiệp, kênh YouTube tài liệu/kể chuyện và hậu kỳ cân màu đồng nhất nhiều góc máy.</p>
+            <ul class="bullet-dark">
+              <li><strong>Quy trình chỉnh màu 4 bước rõ ràng</strong>Cân sáng nền từ file gốc → khóa đồng đều màu giữa các máy quay → tăng chiều sâu tương phản → hoàn thiện sắc nét.</li>
+              <li><strong>Xuất chuẩn Full-HD 1920×1080 60fps</strong>Khung hình ổn định, không giật nhảy, âm thanh lời bình tách bạch trên nền nhạc.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="mini-grid-4">
+        <div class="mini-box">
+          <h4>TikTok / Reels Ads Theo Tuần</h4>
+          <p>Nhận dựng đều 5–10 clip/tuần cho shop thời trang, spa, F&amp;B, đồ gia dụng và review sản phẩm.</p>
+        </div>
+        <div class="mini-box">
+          <h4>YouTube Dài / Tài Liệu 16:9</h4>
+          <p>Dựng video 5–20 phút dùng footage thật &amp; tư liệu báo chí sạch bản quyền, giữ nhịp kể lôi cuốn.</p>
+        </div>
+        <div class="mini-box">
+          <h4>Phim Cưới &amp; Teaser Sự Kiện</h4>
+          <p>Hậu kỳ phóng sự cưới đúng mạch cảm xúc, cân màu đồng nhất giữa máy Sony &amp; Canon, xuất 60fps.</p>
+        </div>
+        <div class="mini-box">
+          <h4>Motion Graphics 15–30s</h4>
+          <p>Chuyển động logo, giới thiệu tính năng sản phẩm, chữ bắt nhịp theo nhạc gọn gàng sạch sẽ.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 2D / 3D / BRAND DESIGN -->
+    <section id="thiet-ke-2d-3d" class="block">
+      <div class="sec-head">
+        <div class="sec-tag">Trụ cột 02 // Thiết Kế 2D/3D Nội Thất, CAD &amp; Nhận Diện Thương Hiệu</div>
+        <h2 class="sec-title">Từ Bản Vẽ Mặt Bằng 2D Chuẩn Tỷ Lệ Tới Phối Cảnh 3D &amp; Ấn Phẩm In Ấn</h2>
+        <p class="sec-desc">Thực hiện trọn vẹn từ bố trí mặt bằng công năng CAD 2D, dựng mô hình 3D nội thất/kiến trúc kèm video camera bay thực tế trong không gian, đến thiết kế logo, bao bì hộp giấy và bộ banner bán hàng.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="work-card">
+          <img src="../media/portfolio/08_Luxury_Architecture_Spatial_Brand_Monograph.jpg" alt="Bản vẽ mặt bằng 2D CAD tỷ lệ chuẩn và thiết kế không gian kiến trúc" loading="lazy" />
+          <div class="work-body">
+            <h3>Mặt Bằng CAD 2D, Phối Cảnh 3D Nội Thất &amp; Video Bay Thực Tế</h3>
+            <p>Bố trí công năng văn phòng, nhà phố, cửa hàng theo kích thước thực tế từng milimet (xuất PDF A3/PNG rõ nét), dựng mô hình 3D bóc mái, góc nhìn nội thất chân thực và render video camera 3D đi xuyên không gian.</p>
+            <div class="tags">
+              <span class="tag">Mặt Bằng CAD 2D</span>
+              <span class="tag">Phối Cảnh 3D Bóc Mái</span>
+              <span class="tag">Video 3D Walkthrough</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <img src="../media/portfolio/07_Luxury_Skincare_Botanical_Brand_Packaging.jpg" alt="Thiết kế nhận diện thương hiệu mỹ phẩm và khuôn bế bao bì 300-DPI" loading="lazy" />
+          <div class="work-body">
+            <h3>Nhận Diện Thương Hiệu &amp; Khuôn Bế Bao Bì In Ấn (300-DPI)</h3>
+            <p>Thiết kế logo vector sắc nét, quy chuẩn màu RGB/CMYK, trải khuôn bế hộp giấy (bleed, đường cấn gấp, tai dán) sẵn sàng chuyển thẳng sang nhà in cho mỹ phẩm, thực phẩm, F&amp;B và hàng tiêu dùng.</p>
+            <div class="tags">
+              <span class="tag">Logo Vector Gốc</span>
+              <span class="tag">Khuôn Bế Hộp 300-DPI</span>
+              <span class="tag">Hệ Màu CMYK Chuẩn In</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <img src="../media/portfolio/04_Streetwear_Brand_Packaging_Print_Specs.jpg" alt="Thiết kế bộ nhận diện nhãn hàng thời trang và quy cách in ấn" loading="lazy" />
+          <div class="work-body">
+            <h3>Thiết Kế Thương Hiệu Thời Trang, Nhãn Mác &amp; Bao Bì</h3>
+            <p>Lên ý tưởng key visual bộ sưu tập, tem nhãn, hộp đóng gói và bản đặc tả kỹ thuật in cho local brand, F&amp;B và thương hiệu bán lẻ muốn nâng tầm hình ảnh chuyên nghiệp.</p>
+            <div class="tags">
+              <span class="tag">Local Brand &amp; F&amp;B</span>
+              <span class="tag">Tem Nhãn &amp; Bao Bì</span>
+              <span class="tag">Bản Đặc Tả In</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <img src="../media/portfolio/05_Ecommerce_Hero_Banner_Social_Campaigns.jpg" alt="Thiết kế ảnh bìa thương mại điện tử và bộ ấn phẩm bài đăng mạng xã hội" loading="lazy" />
+          <div class="work-body">
+            <h3>Ảnh Bìa Sàn TMĐT, Poster &amp; Bộ Bài Đăng Social Dài Hạn</h3>
+            <p>Thiết kế ảnh bìa sản phẩm Shopee/TikTok Shop, khung chèn sản phẩm, poster sự kiện và gói thiết kế bài đăng Facebook/Instagram giữ đều bố cục nhận diện theo tuần hoặc tháng.</p>
+            <div class="tags">
+              <span class="tag">Ảnh Bìa Shopee / TikTok</span>
+              <span class="tag">Social Post Theo Tháng</span>
+              <span class="tag">Giao Nhanh Đúng Hẹn</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: KOC BOOKING -->
+    <section id="booking-koc" class="block">
+      <div class="sec-head">
+        <div class="sec-tag">Trụ cột 03 // CTV Kết Nối &amp; Booking KOC / KOL Thực Chiến</div>
+        <h2 class="sec-title">Triển Khai Chiến Dịch KOC Gọn Gàng, Đúng Tệp &amp; Minh Bạch Tiến Độ</h2>
+        <p class="sec-desc">Làm việc trực tiếp với cả nhãn hàng cần ra đơn lẫn các bạn KOC Nano/Micro (1K–100K+ FL) trên TikTok &amp; Facebook ở các ngành: Mỹ phẩm, Thời trang, F&amp;B, Gia dụng, Nội thất và Thú cưng.</p>
+      </div>
+
+      <div class="koc-wrap">
+        <img src="../media/koc-partner-card-2026.png" alt="Kết nối cộng đồng KOC và nhãn hàng bán hàng thực tế" loading="lazy" />
+        <div>
+          <h3 style="font-size:21px;font-weight:800;margin-bottom:6px;">Linh hoạt theo đúng đặc thù sản phẩm của nhãn hàng</h3>
+          <p style="font-size:14.5px;color:var(--muted);">Không ép rập khuôn một kiểu booking — tư vấn cách triển khai an toàn và tối ưu chi phí nhất cho từng phân khúc hàng.</p>
+          <ul class="koc-list">
+            <li>
+              <strong>1. Chiến dịch Freecast + Affiliate (TikTok Shop)</strong>
+              Phù hợp mỹ phẩm, thời trang, đồ uống, đồ thú cưng: lọc đúng KOC có tương tác &amp; GMV thật, theo dõi từ lúc gửi mẫu đến khi lên bài gắn giỏ hàng.
+            </li>
+            <li>
+              <strong>2. Chiến dịch Paid Cast &amp; Kéo Khách Về Fanpage/Zalo</strong>
+              Phù hợp spa, salon, hàng nội thất cồng kềnh cần chốt cọc trực tiếp hoặc cần mẫu nữ quay review theo kịch bản chỉ định — kiểm soát chặt chất lượng nội dung.
+            </li>
+            <li>
+              <strong>3. Lợi thế hỗ trợ hậu kỳ trọn gói</strong>
+              Trực tiếp biên tập kịch bản ngắn và dựng hoàn thiện video review cho các nhãn hàng cần đồng bộ chất lượng clip chạy Ads.
+            </li>
+            <li>
+              <strong>4. Báo cáo Google Sheet minh bạch theo thời gian thực</strong>
+              Cập nhật rõ link kênh, chỉ số follower/GMV, trạng thái nhận mẫu và ngày trả bài từng KOC để nhãn hàng dễ kiểm soát.
+            </li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://zalo.me/0789326557" target="_blank" rel="noopener">Gửi brief sản phẩm qua Zalo</a>
+            <a class="btn" href="../koc-booking-2026.html">Xem trang giới thiệu Booking KOC →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SUPPLEMENTARY WEB & KPI -->
+    <section class="block">
+      <div class="sec-head">
+        <div class="sec-tag">Hạng mục mở rộng // Dành cho Doanh Nghiệp &amp; Khách Quốc Tế</div>
+        <h2 class="sec-title">Thiết Kế Landing Page, Giao Diện Web &amp; Bảng Báo Cáo KPI</h2>
+        <p class="sec-desc">Hỗ trợ các chủ doanh nghiệp cần trang đích bán hàng gọn đẹp, bảng điều khiển theo dõi doanh thu/chiến dịch hoặc đồng bộ dữ liệu Google Sheets – Excel.</p>
+      </div>
+      <article class="work-card" style="max-width:760px;">
+        <img src="../media/portfolio/04_Solis_Fintech_Web_UI_Executive_Dashboard.jpg" alt="Thiết kế giao diện Web Dashboard và hệ thống báo cáo KPI" loading="lazy" />
+        <div class="work-body">
+          <h3>Giao Diện Web / Landing Page &amp; Hệ Thống Báo Cáo Dữ Liệu</h3>
+          <p>Thiết kế giao diện tối giản, dễ đọc trên cả máy tính lẫn điện thoại, kết hợp bảng tổng hợp chỉ số bán hàng giúp chủ shop và doanh nghiệp theo dõi hiệu quả chiến dịch rõ ràng.</p>
+          <div class="tags">
+            <span class="tag">Landing Page Chuyển Đổi</span>
+            <span class="tag">Dashboard KPI</span>
+            <span class="tag">Google Sheets / Excel</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- PROCESS & CONTACT -->
+    <section id="lien-he" class="block" style="margin-bottom:20px;">
+      <div class="sec-head">
+        <div class="sec-tag">Quy trình hợp tác rõ ràng</div>
+        <h2 class="sec-title">4 Bước Làm Việc Gọn Nhanh — Không Vòng Vo</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-n">BƯỚC 01</div>
+          <h4>Nhận yêu cầu &amp; chốt giá</h4>
+          <p>Bạn gửi brief, file gốc hoặc sản phẩm qua Zalo. Mình xem kỹ, tư vấn phương án phù hợp và báo giá rõ ngay.</p>
+        </div>
+        <div class="step">
+          <div class="step-n">BƯỚC 02</div>
+          <h4>Gửi bản nháp kiểm tra</h4>
+          <p>Gửi trước bố cục, nhịp dựng hoặc danh sách KOC để hai bên thống nhất sớm, tránh tốn công sửa lại nhiều.</p>
+        </div>
+        <div class="step">
+          <div class="step-n">BƯỚC 03</div>
+          <h4>Hoàn thiện &amp; tinh chỉnh</h4>
+          <p>Chỉnh kỹ ánh sáng, màu sắc, âm thanh hoặc chi tiết kỹ thuật đúng theo góp ý của bạn trước khi chốt bản cuối.</p>
+        </div>
+        <div class="step">
+          <div class="step-n">BƯỚC 04</div>
+          <h4>Bàn giao đủ file gốc</h4>
+          <p>Gửi đầy đủ file chất lượng cao qua Google Drive (không nén vỡ) và hỗ trợ nhanh khi bạn cần tái sử dụng.</p>
+        </div>
+      </div>
+
+      <div class="cta-banner">
+        <div>
+          <h3>Cần báo giá nhanh hoặc xem thêm mẫu đúng ngành hàng?</h3>
+          <p>Nhắn trực tiếp Zalo <strong>0789 326 557</strong> kèm yêu cầu cụ thể (dạng video, bản vẽ 2D/3D hay sản phẩm cần book KOC), mình phản hồi nhanh trong vài phút.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-white" href="https://zalo.me/0789326557" target="_blank" rel="noopener">Nhắn Zalo: 0789 326 557</a>
+          <a class="btn btn-outline-light" href="mailto:levanthien745@gmail.com">levanthien745@gmail.com</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 Lê Văn Thiện · Dựng Video, Thiết Kế 2D/3D &amp; Kết Nối KOC · Làm việc Remote toàn quốc</div>
+      <div>
+        <a href="https://zalo.me/0789326557" target="_blank" rel="noopener">Zalo 0789 326 557</a> ·
+        <a href="../CV_Le_Van_Thien_VN.pdf" target="_blank" rel="noopener">CV Tiếng Việt</a> ·
+        <a href="../index.html">English Version</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
